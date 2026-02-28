@@ -11,7 +11,7 @@ int main() {
     && (and)
     || (or) 
     */
-    // +, -, *, /
+    // +, -, *, / ;
     char c;
     int a, b, result;
     printf("1. Addition (a)\n2. Subtraction (b)\n3. Multiplication (c)\n4. Division (d)\n\nEnter the operation: ");

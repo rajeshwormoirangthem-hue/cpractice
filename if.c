@@ -1,6 +1,6 @@
 #include<stdio.h>
 int main() {
-    int a = 6;
+    int a = 7;
     if (a%2 == 0){
         printf("%d is divided by 2:", a);
     }
